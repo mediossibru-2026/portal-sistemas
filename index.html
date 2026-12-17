@@ -29,8 +29,6 @@
       background:var(--fondo);color:var(--tinta);
       min-height:100vh;display:flex;flex-direction:column;
     }
-
-    /* ===== Encabezado ===== */
     header.hero{
       background:linear-gradient(100deg,var(--verde-oscuro) 0%,var(--verde) 45%,var(--verde-medio) 78%,var(--verde-claro) 100%);
       color:var(--blanco);padding:26px 32px;
@@ -47,15 +45,12 @@
       color:#fff;font-size:.75rem;font-weight:600;letter-spacing:.5px;
       text-transform:uppercase;padding:6px 14px;border-radius:999px;
     }
-
-    /* ===== Contenido ===== */
     main{flex:1;width:100%;max-width:1200px;margin:0 auto;padding:34px 24px 48px}
     .section-head{display:flex;align-items:baseline;gap:12px;margin-bottom:20px}
     .section-head h2{font-size:1.15rem;color:var(--verde-oscuro)}
     .count{font-size:.78rem;font-weight:700;color:var(--verde);background:var(--verde-fondo);
       padding:4px 12px;border-radius:999px}
     .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px}
-
     .card{
       background:var(--blanco);border-radius:var(--radio);box-shadow:var(--sombra);
       border-top:4px solid var(--verde-medio);padding:22px;
@@ -70,8 +65,6 @@
     .card h3{font-size:1.02rem;color:var(--verde-oscuro)}
     .card .desc{font-size:.84rem;color:var(--gris);line-height:1.45}
     .links{display:flex;flex-direction:column;gap:10px;margin-top:auto}
-
-    /* ===== Botones de acceso ===== */
     .btn{
       display:flex;align-items:center;justify-content:space-between;gap:10px;
       padding:11px 14px;border-radius:10px;text-decoration:none;
@@ -83,23 +76,17 @@
     .btn svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2;
       stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
     .btn .row{display:flex;align-items:center;gap:8px}
-
     .btn-sistema{background:var(--verde);color:#fff}
     .btn-sistema .tag{background:rgba(255,255,255,.22);color:#fff}
     .btn-sistema:hover{background:var(--verde-oscuro)}
-
     .btn-admin{background:#fff;color:var(--verde-oscuro);border-color:#C8E6C9}
     .btn-admin .tag{background:var(--verde-fondo);color:var(--verde-oscuro)}
     .btn-admin:hover{background:var(--verde-fondo);border-color:var(--verde-claro)}
-
     .btn-manual{background:#fff;color:var(--acento);border-color:#FFE0B2}
     .btn-manual .tag{background:var(--acento-suave);color:var(--acento)}
     .btn-manual:hover{background:var(--acento-suave);border-color:#FFB74D}
-
-    /* ===== Pie ===== */
     footer{background:var(--verde-oscuro);color:rgba(255,255,255,.85);
       text-align:center;font-size:.8rem;padding:16px}
-
     @media(max-width:520px){
       header.hero{padding:18px 20px}
       .brand h1{font-size:1.12rem}
@@ -125,12 +112,12 @@
   <main>
     <div class="section-head">
       <h2>Sistemas y Herramientas</h2>
-      <span class="count">6 sistemas</span>
+      <span class="count">7 sistemas</span>
     </div>
 
     <div class="grid">
 
-      <!-- 1. Base de Datos Clientes
+      <!-- 1. Base de Datos Clientes -->
       <article class="card">
         <div class="card-head">
           <span class="icon-badge">
@@ -155,7 +142,7 @@
         </div>
       </article>
 
-      <!-- 2. Sistema Off Line
+      <!-- 2. Sistema Off Line -->
       <article class="card">
         <div class="card-head">
           <span class="icon-badge">
@@ -176,7 +163,7 @@
         </div>
       </article>
 
-      <!-- 3. Gestión de Celulares
+      <!-- 3. Gestión de Celulares -->
       <article class="card">
         <div class="card-head">
           <span class="icon-badge">
@@ -193,7 +180,7 @@
         </div>
       </article>
 
-      <!-- 4. Gestión de Personal
+      <!-- 4. Gestión de Personal -->
       <article class="card">
         <div class="card-head">
           <span class="icon-badge">
@@ -210,7 +197,7 @@
         </div>
       </article>
 
-      <!-- 5. ATS SIBRU
+      <!-- 5. ATS SIBRU -->
       <article class="card">
         <div class="card-head">
           <span class="icon-badge">
@@ -227,29 +214,35 @@
         </div>
       </article>
 
-      <!-- 6. Impresión de Tickets
+      <!-- 6. Sistema de Pedidos -->
       <article class="card">
         <div class="card-head">
           <span class="icon-badge">
-            <svg viewBox="0 0 24 24">
-              <polyline points="6 9 6 2 18 2 18 9"/>
-              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
-              <rect x="6" y="14" width="12" height="8"/>
-            </svg>
+            <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          </span>
+          <h3>Sistema de Pedidos</h3>
+        </div>
+        <p class="desc">Gestión, seguimiento y control de pedidos internos y externos.</p>
+        <div class="links">
+          <a class="btn btn-sistema" href="https://script.google.com/macros/s/AKfycbwPmqHJ8g4BqFFjAcH1JjeIGNOSmcxNTfXiyj9t1euQlvvpOfvHeNPIZ__d98oSkC4Pmg/exec" target="_blank" rel="noopener">
+            <span class="row"><svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>Abrir Sistema</span>
+            <span class="tag">Sistema</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- 7. Impresión de Tickets -->
+      <article class="card">
+        <div class="card-head">
+          <span class="icon-badge">
+            <svg viewBox="0 0 24 24"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
           </span>
           <h3>Impresión de Tickets</h3>
         </div>
         <p class="desc">Impresión de tickets para operaciones en punto de venta.</p>
         <div class="links">
           <a class="btn btn-sistema" href="https://mediossibru-2026.github.io/Sistema-SIBRU-OFF-LINE/facturacion.html" target="_blank" rel="noopener">
-            <span class="row">
-              <svg viewBox="0 0 24 24">
-                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
-                <polyline points="15 3 21 3 21 9"/>
-                <line x1="10" y1="14" x2="21" y2="3"/>
-              </svg>
-              Abrir Sistema
-            </span>
+            <span class="row"><svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>Abrir Sistema</span>
             <span class="tag">Sistema</span>
           </a>
         </div>
